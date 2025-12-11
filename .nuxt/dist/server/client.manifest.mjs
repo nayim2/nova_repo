@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/nayim/Downloads/nova-main/nova-main/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
